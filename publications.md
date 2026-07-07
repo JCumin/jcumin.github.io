@@ -24,6 +24,7 @@ title: Publications
 
 ## International Journals
 
+- [IMWUT 2026] *Multi-resident data association in smart homes via MDP modeling and behavior cloning*. Xi Chen, Julien Cumin, Fano Ramparany, Dominique Vaufreydaz.
 - [ESWA 2025] *Multi-subject human activities: a survey of recognition and evaluation methods based on a formal framework*. Luca Arrotta, Gabriele Civitarese, Xi Chen, Julien Cumin, Claudio Bettini.
 - [TOMM 2024] *Generating and Evaluating Data of Daily Activities with an Autonomous Agent in a Virtual Smart Home*. Lysa Gramoli, Julien Cumin, Jérémy Lacoche, Anthony Foulonneau, Bruno Arnaldi, Valérie Gouranton.
 - [TAAS 2021] *PSINES: activity and availability prediction for adaptive ambient intelligence*. Julien Cumin, Grégoire Lefebvre, Fano Ramparany, James L. Crowley.
@@ -38,6 +39,12 @@ title: Publications
 
 ## Patent applications
 
+- [2026] *Process for the unsupervised clustering of data using Matryoshka reconstruction*. Julien Cumin, Marc Pinet, Samuel Berlemont.
+- [2026] *Process for the adaptation of the analysis of data flwos to hardware and software acceleration characteristics*. Julien Cumin, François Aïssaoui.
+- [2026] *Process for conditioning anomaly detection using contextual knowledge*. Julien Cumin, Samuel Berlemont.
+- [2025] *System for automatic cut-off of battery charging of a device*. Mikael Marche, Julien Cumin.
+- [2025] *System for display resource saving for tactile screens*. Julien Cumin, Julien Pairis.
+- [2025] *Process for the unsupervized characterization of anomalies in data*. Julien Cumin, Samuel Berlemont.
 - [2024] *Process for splitting a sequence of data captured in multi-user situations*. Xi Chen, Julien Cumin, Fano Ramparany.
 - [2024] *System for changing configuration of a device in a network without establising explicit connection*. Julien Cumin, Kévin L’Héréec.
 - [2024] *System for saving rendering resources depending on user gaze*. Julien Cumin, Julien Pairis.
