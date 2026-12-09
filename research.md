@@ -46,9 +46,12 @@ See Datasets tab.
 ### International conferences
 
 - [PerCom CoMoRe-AI workshop: 2025, 2026](https://sites.google.com/view/comorea25) (TPC member)
+- [PerCom Work-in-Progress: 2027](https://percom.org/call-for-wip-papers/) (TPC member)
 - [ACII 2023](https://acii-conf.net/2023/)
 - [ICPR 2022](https://www.icpr2022.com/)
 
 ### National conferences
 
 - [IHM 2022](https://ihm2022.afihm.org/fr/)
+
+
